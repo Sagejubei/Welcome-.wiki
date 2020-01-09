@@ -5,10 +5,11 @@
   <meta name="viewport"
      content="width=device-width, initial-scale=1, user-scalable=yes">
  
-  <title>Hello My Name is Victor Cabrera</title>
+  <title>Victor's Town Hall Discussion</title>
 </head>
 <body>
-Hello my name is Victor Cabrera!
- 
+<h1>Victor's Town Hall Discussion</h1>
+<p>Welcome to Victor Cabrera Town Hall.</p>
+<p>We are haiving an open discussions for our Web Design Class.</p>
 </body>
 </html>
