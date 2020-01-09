@@ -11,6 +11,7 @@
 <h1>Victor's Town Hall Discussion</h1>
 <p>Welcome to Victor Cabrera Town Hall.</p>
 <p>We are haiving an open discussions for our Web Design Class.</p>
+</body>
 body{
 	font: 20px Verdana;
 }
@@ -31,6 +32,4 @@ h1{
 	border: 1px solid orange;
 	width: 300px;
 }
-
-</body>
 </html>
