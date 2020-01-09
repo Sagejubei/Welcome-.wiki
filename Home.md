@@ -12,24 +12,4 @@
 <p>Welcome to Victor Cabrera Town Hall.</p>
 <p>We are haiving an open discussions for our Web Design Class.</p>
 </body>
-body{
-	font: 20px Verdana;
-}
-
-h1{
-	font: 20px Verdana;
-	color: red;
-}
-
-.Input{
-	font: 20px Verdana;
-	border: 1px solid organge;
-	width: 300px;
-}
-
-.Submit{
-	font: 20px Verdana;
-	border: 1px solid orange;
-	width: 300px;
-}
 </html>
