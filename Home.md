@@ -9,7 +9,6 @@
 <h1>Victor's Home Page</h1>
 <p>Welcome to Victor Cabrera Town Hall.</p>
 <p>We are haiving an open discussions for our Web Design Class.</p>
-</body>
 <div class="comment">
 <textarea id="title" type="text "rows="2" cols="4" onkeyup="Allow()" placeholder="write a comment......"></textarea>
 <input type="submit" value="Post" onclick="insert()" style="width:20px;" /></form>
@@ -39,5 +38,6 @@ messageBox.innerHTML = "";
 messageBox.innerHTML += " " + titles.join("<br/> ") + "<br/>";
 }
 </script>
+</body>
 
 </html>
