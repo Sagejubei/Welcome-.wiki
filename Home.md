@@ -6,7 +6,7 @@
      content="width=device-width, initial-scale=1, user-scalable=yes">
 </head>
 <body>
-<h1>Victor's Town Hall Discussion</h1>
+<h1>Victor's Home Page</h1>
 <p>Welcome to Victor Cabrera Town Hall.</p>
 <p>We are haiving an open discussions for our Web Design Class.</p>
 </body>
