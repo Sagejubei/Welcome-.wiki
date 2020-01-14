@@ -9,35 +9,9 @@
 <h1>Victor's Home Page</h1>
 <p>Welcome to Victor Cabrera Town Hall.</p>
 <p>We are haiving an open discussions for our Web Design Class.</p>
-<div class="comment">
-<textarea id="title" type="text "rows="2" cols="4" onkeyup="Allow()" placeholder="write a comment......"></textarea>
-<input type="submit" value="Post" onclick="insert()" style="width:20px;" /></form>
-</div>
-<div id="display"></div>
-<script type="text/javascript">
-var titles = [];
-var titleInput = document.getElementById("title");
-var messageBox = document.getElementById("display");
-function Allow()
-{
-if (!user.title.value.match(/[a-zA-Z]$/) && user.title.value !="")
-{
-user.title.value="";
-alert("Please Enter only alphabets");
-}
-window.location.reload()
-}
-function insert () {
-titles.push(titleInput.value);
-clearAndShow();
-}
-function clearAndShow ()
-{
-titleInput.value = "";
-messageBox.innerHTML = "";
-messageBox.innerHTML += " " + titles.join("<br/> ") + "<br/>";
-}
-</script>
+<form action="#" method="post">
+<textarea> This is a simple comment box. </textarea>
+</form>
 </body>
 
 </html>
