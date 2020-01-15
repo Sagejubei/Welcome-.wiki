@@ -12,6 +12,9 @@
 <form action="#" method="post">
 <textarea> This is a simple comment box. </textarea>
 </form>
+<p>Please enter your e-mail address to subscribe to our newsletter.</p>
+<p class="first field">E-Mail: <input type="text" name="email" id="email"
+title="Enter e-mail here."></p> <p><input type="submit" value="Subscribe"></p>
 </body>
 
 </html>
