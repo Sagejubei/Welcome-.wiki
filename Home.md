@@ -19,5 +19,13 @@ title="Enter e-mail here."></p>
   <frame src="frame_c.htm">
 </frameset>
 </div>
+<head>
+<div meta charset="utf-8">
+<title>index</title>
+</head>
+
+<body>
+<textarea name="" id="" cols="30" rows ="20"></textarea>
+</div>
 </body>
 </html>
