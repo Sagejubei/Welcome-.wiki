@@ -2,6 +2,10 @@
 <html>
 <head>
 <title>Victor's Home Page</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
 <p>Welcome to Victor Cabrera Town Hall.</p>
 <p>We are having an open discussions for our Web Design Class.</p>
 <p>Please enter your e-mail address to subscribe to our newsletter.</p>
