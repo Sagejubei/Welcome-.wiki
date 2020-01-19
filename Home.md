@@ -13,5 +13,11 @@
 <p class="first field">E-Mail: <input type="text" name="email" id="email"
 title="Enter e-mail here."></p> 
 <p><input type="submit" value="Subscribe"></p>
+<div frameset cols="25%,50%,25%">
+  <frame src="frame_a.htm">
+  <frame src="frame_b.htm">
+  <frame src="frame_c.htm">
+</frameset>
+</div>
 </body>
 </html>
