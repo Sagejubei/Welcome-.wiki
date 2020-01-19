@@ -1,10 +1,11 @@
+<!doctype html>
 <html>
 <head>
-<form action="/action_page.php" id="usrform">
-  Name: <input type="text" name="usrname">
-  <input type="submit">
-</form>
+<meta charset="utf-8">
+<title>index</title>
+</head>
 
-<textarea name="comment" form="usrform">Enter text here...</textarea>
+<body>
+<textarea name="" id="" cols="30" rows ="20"></textarea>
 </body>
 </html>
