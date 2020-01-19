@@ -21,9 +21,6 @@ title="Enter e-mail here."></p>
 </div>
 <div meta charset="utf-8">
 <title>index</title>
-</head>
-
-<body>
 <textarea name="" id="" cols="30" rows ="20" placeholder="Please enter your comment here."></textarea>
 </div>
 </body>
