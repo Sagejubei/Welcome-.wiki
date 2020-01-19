@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<p>Welcome to Victor Cabrera Town Hall.</p>
+<h2>Welcome to Victor Cabrera Town Hall.</h2>
 <p>We are having an open discussions for our Web Design Class.</p>
 <p>Please enter your e-mail address to subscribe to our newsletter.</p>
 <p class="first field">E-Mail: <input type="text" name="email" id="email"
