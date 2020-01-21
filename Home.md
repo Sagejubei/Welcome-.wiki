@@ -8,7 +8,6 @@
 <meta charset="UTF-8">
 <link rel="stylesheet" href="style.css">
 </head>
-h1 { color: hsl(120, 100%, 25%)
 <body>
 <h1>Welcome to Victor Cabrera Town Hall.</h1>
 <p>We are having an open discussions for our Web Design Class.</p>
@@ -21,6 +20,7 @@ title="Enter e-mail here."></p>
   <frame src="frame_b.htm">
   <frame src="frame_c.htm">
 </frameset>
+h1 { color: hsl(120, 100%, 25%)
 <form action="/html/tags/html_form_tag_action.cfm" method="post">
 </div>
 body { font-size: 100%;
