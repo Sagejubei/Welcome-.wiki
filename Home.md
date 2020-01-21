@@ -22,5 +22,15 @@ title="Enter e-mail here."></p>
 <title>index</title>
 <textarea name="" id="" cols="30" rows ="20" placeholder="Please enter your comment here."></textarea>
 </div>
+<form action="/html/tags/html_form_tag_action.cfm" method="post">
+<div>
 </body>
+<form action="/html/tags/html_form_tag_action.cfm" method="post">
+<div>
+<textarea name="comments" id="comments" style="font-family:sans-serif;font-size:1.2em;">
+Hey... say something!
+</textarea>
+</div>
+<input type="submit" value="Submit">
+</form>
 </html>
