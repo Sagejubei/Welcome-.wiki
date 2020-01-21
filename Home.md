@@ -1,4 +1,7 @@
 <!DOCTYPE html>
+<style>
+    @import 'styles.css';
+</style>
 <html>
 <head>
 <title>Victor's Home Page</title>
