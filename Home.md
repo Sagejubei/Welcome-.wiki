@@ -24,11 +24,6 @@ Hey... say something!
 </textarea>
 </div>
 <input type="submit" value="Submit">
-</form>
-</body>
-<audio src="/music/good_enough.mp3" controls>	
-<p>Fallback content goes here.</p>
-</audio>
 <iframe src="/html/tags/html_iframe_tag_example.cfm" width="150" height="150" seamless></iframe>
-<iframe width="375" height="315" src="<iframe width="723" height="409" src="https://www.youtube.com/embed/PzJIvYNFN6c" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="375" height="315" src="<iframe width="723" height="409" src="https://www.youtube.com/embed/PzJIvYNFN6c" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>" 
 </html>
