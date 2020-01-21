@@ -18,7 +18,7 @@ title="Enter e-mail here."></p>
   <frame src="frame_c.htm">
 </frameset>
 <form action="/html/tags/html_form_tag_action.cfm" method="post">
-<div>
+</div>
 <textarea name="comments" id="comments" style="font-family:sans-serif;font-size:1.2em;">
 Hey... say something!
 </textarea>
