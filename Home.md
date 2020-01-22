@@ -18,7 +18,7 @@ title="Enter e-mail here."></p>
 <ul class="speakers">
 <li>Week 1: <a href="speakers/brancaccio.html"> David Brancaccio</a></li>
 <li>Week 2: <a href="speakers/fitzpatrick.html"> Robert Fitzpatrick</a></li>
-<li>March: <a href="speakers/williams.html"> Juan Williams</a></li>
+<li>Week 3: <a href="speakers/williams.html"> Juan Williams</a></li>
 main { border: 2px solid black; padding: 1em; }
 h1 { font-family: Arial, sans-serif; } p { margin-left: 3em; }
 <div frameset cols="25%,50%,25%">
