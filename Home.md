@@ -16,9 +16,9 @@
 title="Enter e-mail here."></p> 
 <p><input type="submit" value="Subscribe"></p>
 <ul class="speakers">
-<li>January: <a href="speakers/brancaccio.html"> David Brancaccio</a></li>
-<li>February: <a href="speakers/fitzpatrick.html"> Robert Fitzpatrick</a></li>
-<li>March: <a href="speak
+<li>Week 1: <a href="speakers/brancaccio.html"> David Brancaccio</a></li>
+<li>Week 2: <a href="speakers/fitzpatrick.html"> Robert Fitzpatrick</a></li>
+<li>Week 3: <a href="speak
 main { border: 2px solid black; padding: 1em; }
 h1 { font-family: Arial, sans-serif; } p { margin-left: 3em; }
 <div frameset cols="25%,50%,25%">
