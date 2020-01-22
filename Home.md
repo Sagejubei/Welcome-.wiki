@@ -15,6 +15,8 @@
 <p class="first field">E-Mail: <input type="text" name="email" id="email"
 title="Enter e-mail here."></p> 
 <p><input type="submit" value="Subscribe"></p>
+main { border: 2px solid black; padding: 1em; }
+h1 { font-family: Arial, sans-serif; } p { margin-left: 3em; }
 <div frameset cols="25%,50%,25%">
   <frame src="frame_a.htm">
   <frame src="frame_b.htm">
