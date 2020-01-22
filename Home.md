@@ -15,6 +15,7 @@
 <p class="first field">E-Mail: <input type="text" name="email" id="email"
 title="Enter e-mail here."></p> 
 <p><input type="submit" value="Subscribe"></p>
+<ul class="speakers">
 <li>January: <a href="speakers/brancaccio.html"> David Brancaccio</a></li>
 <li>February: <a href="speakers/fitzpatrick.html"> Robert Fitzpatrick</a></li>
 <li>March: <a href="speak
