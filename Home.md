@@ -16,7 +16,7 @@
 title="Enter e-mail here."></p> 
 <p><input type="submit" value="Subscribe"></p>
 <ul class="speakers">
-<li>Week 1: <a href="speakers/brancaccio.html"> David Brancaccio</a></li>
+<li>Week 1: <a href="speakers/brancaccio.html">Introduction to Web Design and HTML</a></li>
 <li>Week 2: <a href="speakers/fitzpatrick.html"> Robert Fitzpatrick</a></li>
 <li>Week 3: <a href="speakers/williams.html"> Juan Williams</a></li>
 main { border: 2px solid black; padding: 1em; }
