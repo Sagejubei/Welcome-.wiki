@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<html>
 <head>
 <style>
 div {
@@ -8,59 +7,6 @@ div {
   border: 15px solid green;
   padding: 50px;
   margin: 20px;
-}
-</style>
-<style>
-* {
-  box-sizing: border-box;
-}
-
-.img-container {
-  float: left;
-  width: 33.33%;
-  padding: 5px;
-}
-
-.clearfix::after {
-  content: "";
-  clear: both;
-  display: table;
-}
-</style>
-<style>
-p.one {
-  border-style: solid;
-  border-width: 5px;
-}
-
-p.two {
-  border-style: solid;
-  border-width: medium;
-}
-
-p.three {
-  border-style: dotted;
-  border-width: 2px;
-}
-
-p.four {
-  border-style: dotted;
-  border-width: thick;
-}
-
-p.five {
-  border-style: double;
-  border-width: 15px;
-}
-
-p.six {
-  border-style: double;
-  border-width: thick;
-}
-
-p.seven {
-  border-style: solid;
-  border-width: 2px 10px 4px 20px;
 }
 </style>
 </head>
