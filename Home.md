@@ -38,8 +38,8 @@ p.seven {
 </style>
 </head>
 <body>
-<h1 class="five">Welcome to Victor Cabrera Town Hall.</h1>
-<p>We are having an open discussions for our Web Design Class.</p>
+<h1>Welcome to Victor Cabrera Town Hall.</h1>
+<p class="five">We are having an open discussions for our Web Design Class.</p>
 <p>Please enter your e-mail address to subscribe to our newsletter.</p>
 <p class="first field">E-Mail: <input type="text" name="email" id="email"
 title="Enter e-mail here."></p> 
