@@ -45,7 +45,7 @@ p.seven {
 title="Enter e-mail here."></p> 
 <p><input type="submit" value="Subscribe"></p>
 <ul class="speakers">
-<li>Week 1: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Introduction to Web Design and HTML</b></a></li>
+<p><b>Week 1: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Introduction to Web Design and HTML</b></a></b></p>
 <li>A web application consists of clients, a web server, and a network. Clients use web browsers to request web pages from the web server. The web server returns the requested pages.</li>
 <li>A local area network (LAN) connects computers that are near to each other. This is often called an intranet. In contrast, a wide area network (WAN) uses routers to connect two or more LANs. The Internet consists of many WANs.</li>
 <li>To request a web page, the web browser sends an HTTP request to the web server. Then, the web server retrieves the HTML for the requested page and sends it back to the browser in an HTTP response. Last, the browser renders the HTML into a web page.</li>
