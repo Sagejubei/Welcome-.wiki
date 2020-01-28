@@ -75,6 +75,7 @@ title="Enter e-mail here."></p>
 <li>Week 1: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Introduction to Web Design and HTML</b></a></li>
 <li>Week 2: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Introduction to CSS</b></a></li>
 <li>Week 3: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Intermediate CSS, Box Model, and Page Layout</b></a></li>
+<li>Week 4: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Hyperlinks, Images, and Tables</b></a></li>
 main { border: 2px solid black; padding: 1em; }
 h1 { font-family: Arial, sans-serif; } p { margin-left: 3em; }
 <div frameset cols="25%,50%,25%">
