@@ -60,11 +60,13 @@ p.seven {
   border-style: solid;
   border-width: 2px 10px 4px 20px;
 }
+
 <html>
 <head>
 <title>Victor's Home Page</title>
 <meta charset="UTF-8">
 <link rel="stylesheet" href="style.css">
+</style>
 </head>
 <body>
 <h1>Welcome to Victor Cabrera Town Hall.</h1>
