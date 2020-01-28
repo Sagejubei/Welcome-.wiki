@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<head>
 <style>
 div {
   background-color: lightgrey;
