@@ -69,32 +69,7 @@ title="Enter e-mail here."></p>
 <li></li>
 <li></li>
 <li>Week 3: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Intermediate CSS, Box Model, and Page Layout</b></a></li>
-<li>Week 4: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Hyperlinks, Images, and Tables</b></a></li>
-main { border: 2px solid black; padding: 1em; }
-<form action="/action_page.php" id="usrform">
-  Name: <input type="text" name="usrname">
-  <input type="submit">
-</form>
-<br>
-<textarea rows="4" cols="50" name="comment" form="usrform">
-Enter text here...</textarea>
-
-<p>The text area above is outside the form element, but should still be a part of the form.</p>
-
-<p><b>Note:</b> The form attribute is not supported in IE.</p>
-h1 { font-family: Arial, sans-serif; } p { margin-left: 3em; }
-<div frameset cols="25%,50%,25%">
-  <frame src="frame_a.htm">
-  <frame src="frame_b.htm">
-  <frame src="frame_c.htm">
-</frameset>
-h1 { color: hsl(120, 100%, 25%)
-<form action="/html/tags/html_form_tag_action.cfm" method="post">
-</div>
-body { font-size: 100%;
-margin-left: 2em;
-background-color: #FFFFCC; } h1 {
-font-size: 200%; color: #00F; }
+<li>Week 4: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Hyperlinks, Images, and Tables</b></a></li><br>
 <iframe width="375" height="315" src="<iframe width="723" height="409" src="https://www.youtube.com/embed/PzJIvYNFN6c" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>" 
 </body>
 </html>
