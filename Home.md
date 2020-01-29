@@ -1,41 +1,4 @@
 <!DOCTYPE html>
-<head>
-<style>
-p.one {
-  border-style: solid;
-  border-width: 5px;
-}
-
-p.two {
-  border-style: solid;
-  border-width: medium;
-}
-
-p.three {
-  border-style: dotted;
-  border-width: 2px;
-}
-
-p.four {
-  border-style: dotted;
-  border-width: thick;
-}
-
-p.five {
-  border-style: double;
-  border-width: 15px;
-}
-
-p.six {
-  border-style: double;
-  border-width: thick;
-}
-
-p.seven {
-  border-style: solid;
-  border-width: 2px 10px 4px 20px;
-}
-</style>
 </head>
 <body>
 <form action="/action_page.php" id="usrform">
@@ -47,7 +10,6 @@ p.seven {
 Enter text here...</textarea>
 
 <p>The text area above is outside the form element, but should still be a part of the form.</p>
-
 <p><b>Note:</b> The form attribute is not supported in IE.</p>
 <h1>Welcome to Victor Cabrera Town Hall.</h1>
 <p class="five">We are having an open discussions for our Web Design Class.</p>
