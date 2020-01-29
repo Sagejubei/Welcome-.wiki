@@ -71,6 +71,17 @@ title="Enter e-mail here."></p>
 <li>Week 3: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Intermediate CSS, Box Model, and Page Layout</b></a></li>
 <li>Week 4: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Hyperlinks, Images, and Tables</b></a></li>
 main { border: 2px solid black; padding: 1em; }
+<form action="/action_page.php" id="usrform">
+  Name: <input type="text" name="usrname">
+  <input type="submit">
+</form>
+<br>
+<textarea rows="4" cols="50" name="comment" form="usrform">
+Enter text here...</textarea>
+
+<p>The text area above is outside the form element, but should still be a part of the form.</p>
+
+<p><b>Note:</b> The form attribute is not supported in IE.</p>
 h1 { font-family: Arial, sans-serif; } p { margin-left: 3em; }
 <div frameset cols="25%,50%,25%">
   <frame src="frame_a.htm">
