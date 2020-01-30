@@ -23,9 +23,22 @@ title="Enter e-mail here."></p>
 <li>To view the HTML for a web page, right-click on the page and select View Source or View Page Source. Then, to view the CSS for a page, you can click on its link in the source code or enter its URL in the address bar.</li>
 <br>
 <p><u><i>Ch 2:How to Code, Test and Validate a Web Page</i></u></p>
+<li>An HTML document consists of a DOCTYPE declaration that indicates what version of HTML is being used and a document tree that contains the HTML elements that define the content and structure of a web page.</li>
+<li>The root element in a document tree is the html element, which always contains a head element and a body element. The head element provides information about the page, and the body element provides the structure and content for the page.</li>
+<li>Most HTML elements consist of an opening tag and a closing tag with content between these tags. When you nest elements with HTML, the inner set of tags must be closed before the outer set.</li>
+<li>Attributes can be coded in an opening tag to supply optional values. An attribute consists of the name of the attribute, an equal sign, and the attribute value. To code multiple attributes, you separate them with spaces.</li>
+<li>An HTML comment can be used to describe or explain a portion of code. Because comments are ignored, you can also use comments to comment out a portion of HTML code so it isn’t rendered by the browser. This can be helpful when you’re testing your HTML code.</li>
+<li>Whitespace consists of characters like tab characters, line return characters, and extra spaces that are ignored by browsers. As a result, you can use whitespace to indent and align your code.</li>
+<li>A CSS rule set consists of a selector and a declaration block. The selector identifies the HTML elements that are going to be formatted. Three of the common CSS selectors select by element (called a type selector), ID, and class.</li>
+<li>The declaration block in a CSS rule set contains one or more declarations that do the formatting. Each declaration (or rule) consists of a property, a colon, a value, and a semicolon.</li>
+<li>CSS comments work like HTML comments. However, CSS comments start with /* and end with */, and HTML comments start with <!-- and end with -->.</li>
+<li>Aptana is a text editor that can be used to edit HTML or CSS code. To help you read the code, Aptana displays the syntax components with different colors. It also provides auto-completion lists and error checking that detects common entry errors.</li>
+<li>When you start a new HTML or CSS file, it’s best to start from a template or an old file that’s similar to the new file that you’re going to create.</li>
+<li>To test an HTML file, you run it on all of the browsers that your clients may use. Then, if you discover problems, you need to debug the code and test it again.</li>
+<li>To validate an HTML or CSS file, you can use a program or website for that purpose. Often, a validation program will detect errors in a file, even though the web page displays the way you want it to on all browser</li>
 
 <li>Week 2: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Introduction to CSS</b></a></li>
-<li>\</li>
+<li></li>
 <li></li>
 <li></li>
 <li></li>
