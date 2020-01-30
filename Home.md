@@ -14,7 +14,7 @@ div {
 </head>
 <body>
 <h1 class="double">Welcome to Victor Cabrera Town Hall.</h1>
-<>We are having an open discussions for our Web Design Class.</p>
+<div>We are having an open discussions for our Web Design Class.</div>
 <p>Please enter your e-mail address to subscribe to our newsletter.</p>
 <p class="first field">E-Mail: <input type="text" name="email" id="email"
 title="Enter e-mail here."></p> 
