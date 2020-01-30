@@ -38,6 +38,20 @@ title="Enter e-mail here."></p>
 <li>To validate an HTML or CSS file, you can use a program or website for that purpose. Often, a validation program will detect errors in a file, even though the web page displays the way you want it to on all browser</li>
 <br>
 <p><u><i>Ch 3:How to use HTML to Structure a Web Page</i></u></p>
+<li>In the head section of an HTML document, the title element provides the text that’s displayed in the browser’s title bar. This is an important element for search engine optimization.</li>
+<li>One common use of the link element in the head section is to identify a custom icon called a favicon that appears in the browser’s tab for the page. This icon may also appear in the browser’s address bar or as part of a bookmark.</li>
+<li>The meta elements in the head section provide metadata that is related to the page. Here, the charset metadata is required for HTML5 validation, and the description and keywords metadata should be coded because they can affect search engine optimization.</li>
+<li>Block elements are the primary content elements of a website, and each block element starts on a new line when it is rendered by a browser. Headings and paragraphs are common block elements.</li>
+<li>Inline elements are coded within block elements, and they don’t start on new lines when they are rendered. Some common inline elements like <i> (for italics) and <b> (for bold) can be used to format text without implying any meaning. Whenever possible, though, you should use the inline elements that imply meaning.</li>
+<li>Character entities are used to display special characters like the ampersand and copyright symbols in an HTML document. In code, character entities start with an ampersand and end with a semicolon as in &nbsp; (a non-breaking space).</li>
+<li>The core attributes that are commonly used for HTML elements are the id, class, and title attributes. The id attribute uniquely identifies one element. The class attribute can be used to identify one or more elements. And the title attribute can provide other information about an element like its tooltip text.</li>
+<li>The HTML5 semantic elements provide a new way to structure the content within an HTML document. This makes it easy to code and format elements. In the long run, it may also improve the way search engines rank your pages.</li>
+<li>Historically, the div element has been used to divide the code for an HTML document into divisions, and the span element has been used to identify portions of text so formatting can be applied to them.</li>
+<li>When you code an absolute URL, you code the complete URL including the domain name. When you code a relative URL, you can use a root-relative path to start the path from the root folder for the website or a document-relative path to start the path from the current document.</li>
+<li>The <a> element (or anchor element) is an inline element that creates a link that usually loads another page. By default, the text of an <a> element is underlined. Also, an unvisited link is displayed in blue and a visited link in purple.</li>
+<li>Lists are block elements that can be used to display both unordered lists and ordered lists. By default, these lists are indented with bullets before the items in an unordered list and numbers before the items in an ordered list.</li>
+<li>The img element is used to display an image file. The three common formats for images are JPEG (for photographs and scans), GIF (for small illustra- tions and logos), and PNG, which combines aspects of JPEG and GI</li>
+<li></li>
 
 <li>Week 2: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Introduction to CSS</b></a></li>
 <li></li>
