@@ -21,6 +21,8 @@ title="Enter e-mail here."></p>
 <li>To view a web page on the Internet, you can enter the URL (Uniform Resource Locator) into a browser’s address bar. A URL consists of the protocol, domain name, path, and filename.</li>
 <li>To view a web page that’s on your own computer or server, you can use the browser’s FileOpen (IE) or FileOpen File (Firefox) command. With Chrome, you can use your file explorer to locate the file for the page and then drag it into the browser window.</li>
 <li>To view the HTML for a web page, right-click on the page and select View Source or View Page Source. Then, to view the CSS for a page, you can click on its link in the source code or enter its URL in the address bar.</li>
+<p>Ch 2 How to Code, Test and Validate a Web Page</P>
+
 <li>Week 2: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Introduction to CSS</b></a></li>
 <li>\</li>
 <li></li>
