@@ -36,6 +36,8 @@ title="Enter e-mail here."></p>
 <li>When you start a new HTML or CSS file, it’s best to start from a template or an old file that’s similar to the new file that you’re going to create.</li>
 <li>To test an HTML file, you run it on all of the browsers that your clients may use. Then, if you discover problems, you need to debug the code and test it again.</li>
 <li>To validate an HTML or CSS file, you can use a program or website for that purpose. Often, a validation program will detect errors in a file, even though the web page displays the way you want it to on all browser</li>
+<br>
+<p><u><i>Ch 3:How to use HTML to Structure a Web Page</i></u></p>
 
 <li>Week 2: <a href="https://devryu.instructure.com/courses/52728/modules"><b>Introduction to CSS</b></a></li>
 <li></li>
