@@ -1,20 +1,16 @@
 <!DOCTYPE html>
+<html>
 <head>
-<div>
 <style>
-p.dotted {border-style: dotted;}
-p.dashed {border-style: dashed;}
-p.solid {border-style: solid;}
-p.double {border-style: double;}
-p.groove {border-style: groove;}
-p.ridge {border-style: ridge;}
-p.inset {border-style: inset;}
-p.outset {border-style: outset;}
-p.none {border-style: none;}
-p.hidden {border-style: hidden;}
-p.mix {border-style: dotted dashed solid double;}
+div {
+  border: 1px solid black;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  margin-right: 150px;
+  margin-left: 80px;
+  background-color: lightblue;
+}
 </style>
-</div>
 </head>
 <h1 class="double">Welcome to Victor Cabrera Town Hall.</h1>
 <p class="five">We are having an open discussions for our Web Design Class.</p>
