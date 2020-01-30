@@ -2,12 +2,8 @@
 <html>
 <head>
 <style>
-div {
-  background-color: lightgrey;
-  width: 300px;
-  border: 15px solid green;
-  padding: 50px;
-  margin: 20px;
+h1 {
+  text-shadow: 2px 2px;
 }
 </style>
 </head>
