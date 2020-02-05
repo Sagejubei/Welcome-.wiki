@@ -9,7 +9,7 @@ h1 {
 </head>
 <body>
 <img src="https://github.com/Sagejubei/Welcome-/blob/master/Landscape%201.JPG" style="width:100%">
-https://github.com/Sagejubei/Welcome-/blob/master/Landscape%201.JPG
+<br>
 <h1 class="double">Welcome to Victor Cabrera Town Hall.</h1>
 <div>We are having an open discussions for our Web Design Class.</div>
 <p>Please enter your e-mail address to subscribe to our newsletter.</p>
