@@ -13,6 +13,9 @@ h1 {
 <img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Teams.JPG" style="width:100%">
 <br>
 <img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Schedule.JPG" style="width:100%">
+<br>
+<img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Rules.JPG" style="width:100%">
+<br>
 <div>
 <iframe width="375" height="315" src="https://www.youtube.com/watch?v=5VB1RvyfISM" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
