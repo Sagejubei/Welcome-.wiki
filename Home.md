@@ -8,7 +8,7 @@ h1 {
 </style>
 </head>
 <body>
-<p> Week 4 Changes I have made to my website. It is really coming together so it is a working progress like my blog.</p>
+<p> Week 5 Changes I have made to my website. It is really coming together so it is a working progress like my blog.</p>
 <p> This is my HomePage will continue to add more as we continue.</p>
 <img src="https://github.com/Sagejubei/Welcome-/blob/master/BB HomePage.JPG" style="width:25%">
 <br>
