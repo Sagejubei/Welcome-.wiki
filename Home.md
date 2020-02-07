@@ -10,16 +10,16 @@ h1 {
 <body>
 <p> Week 4 Changes I have made to my website. It is really coming together so it is a working progress like my blog.</p>
 <p> This is my HomePage will continue to add more as we continue.</p>
-<img src="https://github.com/Sagejubei/Welcome-/blob/master/BB HomePage.JPG" style="width:100%">
+<img src="https://github.com/Sagejubei/Welcome-/blob/master/BB HomePage.JPG" style="width:50%">
 <br>
 <p>This is my Teams tab where you would be able to see the teams and their overall.</p>
-<img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Teams.JPG" style="width:100%">
+<img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Teams.JPG" style="width:50%">
 <br>
 <p>This is the Schedule tab where you can see where what teams plays each other.</p>
-<img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Schedule.JPG" style="width:100%">
+<img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Schedule.JPG" style="width:50%">
 <br>
 <p>This is the Rule tab where members can see what are the rules to our Madden Online Franchise League.</p>
-<img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Rules.JPG" style="width:100%">
+<img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Rules.JPG" style="width:50%">
 <br>
 <div>
 <iframe width="375" height="315" src="https://www.youtube.com/watch?v=5VB1RvyfISM" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
