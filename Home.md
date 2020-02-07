@@ -15,8 +15,10 @@ h1 {
 <p>This is my Teams tab where you would be able to see the teams and their overall.</p>
 <img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Teams.JPG" style="width:100%">
 <br>
+<p>This is the Schedule tab where you can see where what teams plays each other.</p>
 <img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Schedule.JPG" style="width:100%">
 <br>
+<p>This is the Rule tab where members can see what are the rules to our Madden Online Franchise League.</p>
 <img src="https://github.com/Sagejubei/Welcome-/blob/master/BB Rules.JPG" style="width:100%">
 <br>
 <div>
