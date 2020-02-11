@@ -8,10 +8,10 @@ h1 {
 </style>
 </head>
 <body>
-<p>My <b>Week 6</b> updates included a Recruitment Form to have players who are interested to submit their information to contact when we need a new user for an open team.</p>
+<p><b>Week 6</b> Updates included a Recruitment Form to have players who are interested to submit their information to contact when we need a new user for an open team.</p>
 <img src="https://github.com/Sagejubei/Welcome-/blob/master/Ballers Bowl Recruitment Form.JPG" style="width:25%">
 <br>
-<p> Week 5 Changes I have made to my website. It is really coming together so it is a working progress like my blog.</p>
+<p><b>Week 5</b> Changes I have made to my website. It is really coming together so it is a working progress like my blog.</p>
 <p> This is my HomePage will continue to add more as we continue.</p>
 <img src="https://github.com/Sagejubei/Welcome-/blob/master/BB HomePage.JPG" style="width:25%">
 <br>
